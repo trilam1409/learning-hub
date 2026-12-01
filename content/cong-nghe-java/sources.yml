@@ -1,0 +1,30 @@
+- id: p00
+  title: "Java-bai1-TổngQuan.pdf"
+  kind: pdf
+- id: p01
+  title: "CNJava_Chuong1_Can ban ve NNLT Java.pdf"
+  kind: pdf
+- id: p02
+  title: "CNJava_Chuong2_Swing.pdf"
+  kind: pdf
+- id: p03
+  title: "CNJava_Chuong3_JDBC.pdf"
+  kind: pdf
+- id: p04
+  title: "CNJava_Chuong4_Concurrency.pdf"
+  kind: pdf
+- id: p05
+  title: "CNJava_Chuong5_Networking.pdf"
+  kind: pdf
+- id: b01
+  title: "Meeting in _CN Java - B01_ .vtt"
+  kind: vtt
+- id: b02
+  title: "Meeting in _CN Java - B02_ .vtt"
+  kind: vtt
+- id: b03
+  title: "Meeting in _CN Java - B03_ .vtt"
+  kind: vtt
+- id: b04
+  title: "Meeting in _CN Java - B04_ .vtt"
+  kind: vtt
